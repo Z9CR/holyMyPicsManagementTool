@@ -16,8 +16,7 @@
 
 1. 克隆仓库：
    ```bash
-   git clone https://github.com/yourname/holymypics.git
-   cd holymypics
+   git clone https://github.com/Z9CR/holymypicsmanagementtool.git
    ```
 2. 运行程序：
     双击运行`run.sh`或者`run.bat`
@@ -37,7 +36,7 @@
 ---
 ## 项目结构
 ```
-holymypics/
+holymypicsmanagementtool/
 ├── main.py              # 程序入口
 ├── utils/
 │   ├── database.py      # 数据库初始化及查询接口
